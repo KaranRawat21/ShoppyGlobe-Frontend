@@ -7,6 +7,10 @@ It features user authentication, product listings, cart management.
 
 https://github.com/KaranRawat21/ShoppyGlobe-Frontend.git
 
+#Live Preview
+
+https://shoppy-globe-frontend-seven.vercel.app/
+
 # Live Preview
 
 ---
