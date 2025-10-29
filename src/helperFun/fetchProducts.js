@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const BASE_URL = "https://shoppyglobe-backend-gkca.onrender.com/api/products";
+const BASE_URL = "https://shoppy-globe-backend-gamma.vercel.app/api/products";
 
 
 
