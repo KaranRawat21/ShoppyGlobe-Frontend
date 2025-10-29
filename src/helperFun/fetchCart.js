@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_URL = "https://shoppyglobe-backend-gkca.onrender.com/api/cart";
+const API_URL = "https://shoppy-globe-backend-gamma.vercel.app/api/cart";
 
 // Get token from localStorage
 const getToken = () => {
